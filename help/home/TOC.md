@@ -4,9 +4,9 @@ user-guide-description: Saiba mais sobre o Adobe Commerce e o Magento Open Sourc
 breadcrumb-title: Vídeos e tutoriais
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: 72e671ee84a7e1d4b7fef63a2a26c2706d5b3398
+source-git-commit: ad78f02569334535328e461058865f03022879aa
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1145'
 ht-degree: 2%
 ---
 
@@ -45,6 +45,7 @@ ht-degree: 2%
 + Adobe Commerce Optimizer {#adobe-commerce-optimizer}
   + [Visão geral](../adobe-commerce-optimizer/overview.md)
   + [Criar sua primeira instância do Adobe Commerce Optimizer](../adobe-commerce-optimizer/create-first-instance.md)
+  + [Commerce Optimizer com um back-end do Commerce PaaS: visão geral](../adobe-commerce-optimizer/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [Gerenciar instâncias do Adobe Commerce Optimizer](../adobe-commerce-optimizer/managing-instances.md)
   + [Assimilar dados de amostra](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [Primeira consulta usando GraphQL](../adobe-commerce-optimizer/first-query.md)
