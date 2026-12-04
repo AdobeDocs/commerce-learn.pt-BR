@@ -1,12 +1,12 @@
 ---
 title: Descoberta de produtos Commerce AI
-description: Saiba como o agente de catálogo da Commerce elimina as lacunas de visibilidade de IA, enriquecendo os dados de produto do Commerce para que os LLMs possam descobrir e recomendar seus produtos.
+description: Saiba como o Adobe Commerce enriquece as páginas de detalhes do produto e o conteúdo do catálogo para que os mecanismos de IA possam descobrir, entender e recomendar produtos relevantes para os compradores.
 role: User
 level: Beginner
 doc-type: Value Video
-last-substantial-update: 2026-06-11
+last-substantial-update: 2026-12-04
 jira: KT-21572
-duration: 451
+duration: 454
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -16,22 +16,40 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+feature_v2:
+  - id: 4067ab89-2e97-5de1-8d98-de8318461a8d
+    internal-label: Products
+  - id: d1e21356-0064-4f48-9089-16e3f0dbd2a6
+    internal-label: Storefront
+  - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
+    internal-label: Configuration
+  - id: dec06508-d41f-555a-87e8-29e8bcdfa95a
+    internal-label: Recommendations
+topic_v2:
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
+subfeature_v2:
+  - id: 3c398179-d35a-51ba-b317-6c5b95feef5e
+    internal-label: Logs
+source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
 workflow-type: tm+mt
-source-wordcount: '160'
+source-wordcount: '237'
 ht-degree: 0%
 ---
 # Descoberta de produtos Commerce AI
 
-[!BADGE Em breve]{type=Informative tooltip="Este recurso será disponibilizado em breve e está sujeito a alterações."}
+À medida que os compradores recorrem cada vez mais a superfícies de IA como o ChatGPT e o Gemini para descobrir produtos, a visibilidade do produto, a compreensão avançada do produto e a relevância para a intenção do comprador estão se tornando críticas para a forma como os produtos são descobertos e recomendados. O Adobe Commerce fornece recursos que permitem aos comerciantes tornar suas vitrines e catálogos de produtos prontos para IA.
 
-Mesmo os catálogos de produtos mais ricos têm apenas visibilidade parcial dos grandes modelos linguísticos (LLMs). Atributos avançados, como variantes de produtos, tipo de moagem, notas de sabor e embalagens, geralmente ficam ocultos atrás de painéis recolhíveis e pop-ups que os rastreadores de IA não podem ler. O agente de catálogo de comércio identifica automaticamente essas lacunas de visibilidade e as resolve — sem alterar a loja voltada para o comprador.
+O **Enriquecimento da Página de Detalhes do Produto** torna as informações de produto avançadas e estruturadas acessíveis aos rastreadores de IA em um formato legível por computador, incluindo variantes, especificações técnicas, opções de configuração e atributos semânticos. Isso permite que os mecanismos de IA desenvolvam uma compreensão mais abrangente dos produtos sem modificar a experiência da loja voltada para o comprador.
+
+O **Enriquecimento do catálogo** transforma as especificações e os atributos de produtos existentes em nomes e descrições de produtos centrados no comprador que articulam o valor do produto, os benefícios, os casos de uso e os problemas resolvidos. Isso permite que os mecanismos de IA conectem melhor as características do produto com a intenção do comprador, melhorando a relevância entre as consultas de descoberta de marca e sem marca.
 
 ## Para quem é este vídeo?
 
 * Merchandisers
 * Administradores do Commerce
 * Profissionais de marketing digital
+* Especialistas em otimização de mecanismos de geração
 
 ## Conteúdo de vídeo
 
