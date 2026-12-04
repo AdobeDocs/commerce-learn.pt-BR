@@ -2,9 +2,9 @@
 user-guide-title: Vídeos e tutoriais do Commerce sobre IA e funcionamento
 user-guide-description: Saiba mais sobre os recursos de IA e comércio agênico no Adobe Commerce por meio de vídeos e tutoriais.
 breadcrumb-title: IA e Commerce Agentic
-source-git-commit: 1e3b88ec32913a3f7c47490b0140d86eb3be4f18
+source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
 workflow-type: tm+mt
-source-wordcount: '73'
+source-wordcount: '81'
 ht-degree: 2%
 ---
 
@@ -15,6 +15,7 @@ ht-degree: 2%
 + [Pesquisa semântica](./semantic-search.md)
 + Commerce Agentic {#agentic-commerce}
   + [Descoberta de produto](./commerce-ai-product-discovery.md)
+  + [Descoberta de produtos de IA para plataformas de comércio de terceiros](./commerce-ai-product-discovery-third-party-platforms.md)
   + [Criação de agente](./agentic-authoring.md)
   + [Desenvolvimento de agente](./agentic-development.md)
 
