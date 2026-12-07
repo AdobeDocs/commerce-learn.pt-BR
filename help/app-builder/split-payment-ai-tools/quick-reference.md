@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 398
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: a9472912c20d157e310abfece16519156b10945f
 workflow-type: tm+mt
 source-wordcount: '1515'
 ht-degree: 0%
-
 ---
-
 # POC de pagamento dividido: referência rápida do tutorial
 
 Esta página resume como é organizada a série de tutoriais de prova de conceito de pagamento fracionado. Ele mapeia cada arquivo de prompt de origem numerado para sua página publicada do Experience League, lista uma ordem de seção sugerida para os leitores e coleta notas para os autores e mantenedores.

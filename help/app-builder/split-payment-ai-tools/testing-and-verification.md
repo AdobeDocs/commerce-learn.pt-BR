@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 359
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
-source-wordcount: '907'
+source-wordcount: '909'
 ht-degree: 0%
-
 ---
-
 # POC de pagamento dividido: guia de teste e verificação
 
 Este guia orienta você na verificação de que cada componente funciona corretamente, na ordem em que devem ser testados. Comece de baixo (módulo Commerce) e trabalhe acima (App Builder).
@@ -93,7 +91,7 @@ curl -X POST https://your-store.example.com/rest/V1/split-payment/set \
 ## Etapa 6 — Colocar uma Ordem de Pagamento de Divisão de Teste
 
 1. Criar um carrinho abaixo de US$ 100 (conectado ao cliente com crédito da loja)
-2. Selecionar Caixa no check-out
+2. Select Cash no checkout
 3. Insira um valor de caixa menor que o total da ordem (por exemplo, US$ 10 de uma ordem de US$ 45)
 4. Confirmar se a mensagem de crédito da loja é exibida
 5. Clique em **Fazer pedido**
@@ -101,8 +99,8 @@ curl -X POST https://your-store.example.com/rest/V1/split-payment/set \
 Após o envio do pedido, verifique no Commerce Admin:
 * A ordem está no status `pending_payment`
 * O pedido tem dois comentários de histórico:
-   1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."` (do App Builder `payment-orchestrator`)
-   2. `"Split payment orchestration completed. Order awaiting cash confirmation."` (do App Builder)
+  1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."` (do App Builder `payment-orchestrator`)
+  2. `"Split payment orchestration completed. Order awaiting cash confirmation."` (do App Builder)
 * Os valores do pagamento parcelado estão visíveis no bloco de pagamento da ordem
 
 > **Se nenhum comentário do App Builder for exibido:** Verifique os logs de ação do App Builder com `aio app logs`. O evento pode não ter sido acionado ou a ação pode ter um erro.

@@ -3,11 +3,9 @@ title: Banners de edição
 description: Elementos visuais reutilizados para anotar recursos ou páginas que se aplicam a uma edição específica
 source-git-commit: 180bfd303df77d95c88fa518253ddff6a67c76d4
 workflow-type: tm+mt
-source-wordcount: '182'
+source-wordcount: '199'
 ht-degree: 0%
-
 ---
-
 # Banners de edição
 
 ## Recurso somente EE {#ee-feature}
