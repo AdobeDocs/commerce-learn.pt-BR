@@ -43,4 +43,4 @@ O Shopper MCP Server for Adobe Commerce ajuda os desenvolvedores a criar experi√
 
 ## Recursos adicionais
 
-Para saber mais sobre o Servidor MCP do Shopper, consulte o [Guia do Servidor MCP do Shopper](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview).
+Para saber mais sobre o Servidor MCP do Shopper, consulte o [Guia do Servidor MCP do Shopper](https://experienceleague.adobe.com/pt-br/docs/commerce/shopper-mcp/overview).
