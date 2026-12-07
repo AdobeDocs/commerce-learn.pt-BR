@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 480
 jira: KT-20902
-last-substantial-update: 2026-04-30T00:00:00Z
+last-substantial-update: 2026-04-30
 source-git-commit: 27811c05f066c95a60ac309472d6488295fb2c96
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 0%
-
 ---
-
 # Guia de implementação passo a passo da POC de pagamento dividido
 
 Esta página é a lista de verificação de implementação. Ele pressupõe que você já assistiu à [visão geral](./overview.md) e à [demonstração completa](./full-demo.md), e que o site da Commerce e o projeto do App Builder estão prontos. As páginas de tutorial individuais contêm detalhes completos sobre cada tópico abaixo. Use esta página para saber o que fazer e em que ordem.
@@ -88,7 +86,7 @@ Em seguida, confirme em um navegador que os campos de pagamento dividido aparece
 
 ## Fase 2 — Configurar variáveis de ambiente
 
-**O que isso faz:** prepara os arquivos de credencial usados pelo App Builder Orchestrator, pelo script de simulação e (opcionalmente) pela extensão da interface do usuário do Experience Cloud. Os mesmos quatro valores OAuth da sua integração do Commerce são usados em cada arquivo `.env`.
+**O que isso faz:** prepara os arquivos de credencial usados pelo App Builder Orchestrator, pelo script de simulação e (opcionalmente) pela extensão da interface do usuário da Experience Cloud. Os mesmos quatro valores OAuth da sua integração do Commerce são usados em cada arquivo `.env`.
 
 Consulte a [referência das variáveis de ambiente](./env-reference.md) para obter a lista completa de variáveis por componente.
 
@@ -172,8 +170,8 @@ Crie um carrinho com menos de US$ 100, insira uma divisão de crédito em dinhei
 
 * O status do pedido é `pending_payment`
 * Dois comentários do App Builder estão visíveis no pedido:
-   1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."`
-   2. `"Split payment orchestration completed. Order awaiting cash confirmation."`
+  1. `"Cash payment of $X.XX pending. Awaiting admin confirmation."`
+  2. `"Split payment orchestration completed. Order awaiting cash confirmation."`
 
 Se nenhum comentário do App Builder for exibido, verifique os logs com `aio app logs` antes de continuar.
 
@@ -212,13 +210,13 @@ Abra o URL do painel na Etapa 3.2. Com um pedido pendente no sistema:
 2. Clique em **Aceitar** e confirme se a ordem foi movida para `processing` no Commerce
 3. Faça um novo pedido, retorne ao painel e clique em **Recusar** — confirmar cancelamento
 
-## Fase 5 (opcional) — Adicionar a extensão da interface do usuário do Experience Cloud
+## Fase 5 (opcional) — Adicionar a extensão da interface do usuário da Experience Cloud
 
 Esta fase incorpora o painel do operador ao shell Commerce Admin em vez de usar o `demo-dashboard` independente. Ignore esta fase se o painel independente atender às suas necessidades.
 
 ### Etapa 5.1 — revisão dos pré-requisitos
 
-A extensão da interface do usuário do Experience Cloud requer credenciais IMS, além dos valores de integração OAuth. Leia a página [Prompt da IA de extensão da interface do usuário do Experience Cloud](./experience-cloud-ui-prompt.md) antes de executar o prompt, prestando atenção ao `OAUTH_CLIENT_ID` e às variáveis IMS relacionadas.
+A extensão da interface do usuário da Experience Cloud requer credenciais IMS, além dos valores de integração OAuth. Leia a [página de prompt da IA de extensão da interface do usuário da Experience Cloud](./experience-cloud-ui-prompt.md) antes de executar o prompt, prestando atenção ao `OAUTH_CLIENT_ID` e às variáveis IMS relacionadas.
 
 ### Etapa 5.2 — Executar o prompt de extensão da interface
 

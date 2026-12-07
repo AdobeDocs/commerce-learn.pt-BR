@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 262
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 1%
-
+source-wordcount: '776'
+ht-degree: 5%
 ---
-
 # POC de pagamento dividido: pré-requisitos e configuração de ambiente
 
 Conclua todas as etapas deste tutorial antes de executar qualquer um dos prompts de construção. A falta de uma única etapa é o motivo mais comum para o fluxo ser interrompido no meio do tutorial.
@@ -70,12 +68,12 @@ Adicione pelo menos **$50** ao crédito da loja. Você testará com um pedido ab
 
 * **[!UICONTROL Name]**: `Split Payment App Builder` (ou qualquer nome que você preferir)
 * Na guia **[!UICONTROL API]**, conceda no mínimo:
-   * `Magento_Sales::actions` (obrigatório para o ponto de extremidade `cash-received`)
-   * `Magento_Sales::cancel` (obrigatório para o ponto de extremidade `cash-decline`)
-   * Gerenciamento de cotas ou carrinhos (completo ou um subconjunto relevante)
-   * **[!UICONTROL Customer balance]** (completo ou um subconjunto relevante)
+  * `Magento_Sales::actions` (obrigatório para o ponto de extremidade `cash-received`)
+  * `Magento_Sales::cancel` (obrigatório para o ponto de extremidade `cash-decline`)
+  * Gerenciamento de cotas ou carrinhos (completo ou um subconjunto relevante)
+  * **[!UICONTROL Customer balance]** (completo ou um subconjunto relevante)
 
-Selecione **[!UICONTROL Save]**, depois **[!UICONTROL Activate]**.
+Select **[!UICONTROL Save]**, depois **[!UICONTROL Activate]**.
 
 **Copie todos os quatro valores; eles são mostrados apenas uma vez:**
 

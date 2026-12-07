@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 293
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '863'
 ht-degree: 1%
-
 ---
-
 # POC de pagamento dividido: decisões de arquitetura e design
 
 Esta página explica as escolhas arquitetônicas por trás da prova de conceito do pagamento dividido. Leia-o antes de usar os prompts de build desta série para entender como cada componente está estruturado e como adaptar os padrões no seu próprio projeto.

@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Technical Video
 duration: 861
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '1029'
 ht-degree: 0%
-
 ---
-
 # Criar uma POC de pagamento dividido: demonstração completa do App Builder
 
 Esta é a apresentação completa da prova de conceito de pagamento dividido criada no Adobe Commerce e no Adobe App Builder. A demonstração pressupõe que você já tenha usado ferramentas de IA e um prompt para produzir a extensão em andamento do Commerce e o aplicativo do App Builder; este vídeo mostra o que acontece depois que o código é mesclado, implantado em um site da Adobe Commerce Cloud usando o tema nativo do Luma e o projeto do App Builder está ativo.
@@ -24,7 +22,7 @@ Um comprador paga com parte em dinheiro e parte **[!UICONTROL Store Credit]**. A
 
 ## Vídeo
 
->[!VIDEO](https://video.tv.adobe.com/v/3484104?captions=por_br&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3484087?learn=on)
 
 ## Para quem é este vídeo?
 

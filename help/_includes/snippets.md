@@ -3,23 +3,21 @@ title: Banners de edição
 description: Elementos visuais reutilizados para anotar recursos ou páginas que se aplicam a uma edição específica
 source-git-commit: 180bfd303df77d95c88fa518253ddff6a67c76d4
 workflow-type: tm+mt
-source-wordcount: '182'
+source-wordcount: '199'
 ht-degree: 0%
-
 ---
-
 # Banners de edição
 
 ## Recurso somente EE {#ee-feature}
 
 <table style="border:1px solid red">
-<tr><td><img alt="Recurso do Adobe Commerce" src="../assets/adobe-logo.svg" width="20" height="20" /> Recurso exclusivo somente no Adobe Commerce (<a href="https://experienceleague.adobe.com/docs/commerce-admin/user-guides/home.html?lang=pt-BR#product-editions">Saiba mais</a>)</td></tr>
+<tr><td><img alt="Recurso do Adobe Commerce" src="../assets/adobe-logo.svg" width="20" height="20" /> Recurso exclusivo somente no Adobe Commerce (<a href="https://experienceleague.adobe.com/docs/commerce-admin/user-guides/home.html#product-editions">Saiba mais</a>)</td></tr>
 </table>
 
 ## Recurso somente B2B {#b2b-feature}
 
 <table style="border:1px solid green">
-<tr><td><img alt="Recurso do Adobe Commerce" src="../assets/b2b.svg" width="20" height="20" /> Recurso exclusivo disponível somente com <a href="https://experienceleague.adobe.com/docs/commerce-admin/b2b/guide-overview.html?lang=pt-BR">B2B para Adobe Commerce</a></td></tr>
+<tr><td><img alt="Recurso do Adobe Commerce" src="../assets/b2b.svg" width="20" height="20" /> Recurso exclusivo disponível somente com <a href="https://experienceleague.adobe.com/docs/commerce-admin/b2b/guide-overview.html">B2B para Adobe Commerce</a></td></tr>
 </table>
 
 ## 400 problemas {#avoid-400-error}

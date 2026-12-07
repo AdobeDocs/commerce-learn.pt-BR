@@ -5,9 +5,7 @@ source-git-commit: 9f538a231ac017a77092aecc912aab99ef0e6d9a
 workflow-type: tm+mt
 source-wordcount: '54'
 ht-degree: 1%
-
 ---
-
 # Links relacionados ao primeiro aplicativo do App Builder
 
 ## App Builder - Primeiras páginas relacionadas ao aplicativo
