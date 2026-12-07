@@ -1,6 +1,6 @@
 ---
-title: Visão geral do Commerce MCP
-description: Saiba como o Commerce MCP e o Adobe Commerce transformam as compras em uma conversa, desde a descoberta de produtos até o check-out, usando IA com catálogo completo e acesso ao carrinho.
+title: Visão geral do servidor MCP do consumidor
+description: Saiba como o servidor MCP do consumidor e o Adobe Commerce transformam as compras em uma conversa, desde a descoberta de produtos até o check-out, usando IA com catálogo completo e acesso ao carrinho.
 role: User
 level: Beginner
 doc-type: Value Video
@@ -16,16 +16,14 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: b6410d3ce45ad1c0bdb92c8b1272a281029b97fb
 workflow-type: tm+mt
-source-wordcount: '155'
+source-wordcount: '173'
 ht-degree: 0%
 ---
-# Visão geral do Commerce MCP
+# Visão geral do servidor MCP do consumidor
 
-[!BADGE Em breve]{type=Informative tooltip="Este recurso será disponibilizado em breve e está sujeito a alterações."}
-
-O Commerce MCP para Adobe Commerce ajuda os desenvolvedores a criarem experiências agenciais personalizadas, da descoberta à finalização, usando dados e ferramentas de comércio em tempo real. Neste vídeo, um Assistente de IA personalizado usa o Commerce MCP para transformar conversas em conversões, entendendo a intenção do comprador e fornecendo recomendações relevantes do produto.
+O Shopper MCP Server for Adobe Commerce ajuda os desenvolvedores a criar experiências agênticas personalizadas, da descoberta à finalização, usando dados e ferramentas de comércio em tempo real. Neste vídeo, um assistente de IA personalizado usa o servidor MCP do consumidor para transformar conversas em conversões, entendendo a intenção do consumidor e fornecendo recomendações relevantes do produto.
 
 ## Para quem é este vídeo?
 
@@ -41,4 +39,8 @@ O Commerce MCP para Adobe Commerce ajuda os desenvolvedores a criarem experiênc
 * Check-out concluído na conversa, sem sair
 * Orientação contextual pós-compra específica para o produto comprado
 
->[!VIDEO](https://video.tv.adobe.com/v/3492318?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/3492285)
+
+## Recursos adicionais
+
+Para saber mais sobre o Servidor MCP do Shopper, consulte o [Guia do Servidor MCP do Shopper](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview).
