@@ -16,7 +16,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
 source-wordcount: '212'
 ht-degree: 0%
@@ -44,5 +44,5 @@ A pesquisa tradicional por palavra-chave corresponde a palavras exatas, mas os c
 
 ## Recursos adicionais
 
-- Para implantações no Adobe Commerce na nuvem, no local e no Adobe Commerce as a Cloud Service, consulte a [[!DNL Live Search] pesquisa semântica](https://experienceleague.adobe.com/pt-br/docs/commerce/live-search/live-search-admin/semantic-search){target="_blank"} no _Guia do Live Search_.
-- Para implantações que usam o Adobe Commerce Optimizer, consulte [Pesquisa semântica](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/setup/semantic-search){target="_blank"} no _Guia do Commerce Optimizer_.
+* Para implantações no Adobe Commerce na nuvem, no local e no Adobe Commerce as a Cloud Service, consulte a [[!DNL Live Search] pesquisa semântica](https://experienceleague.adobe.com/pt-br/docs/commerce/live-search/live-search-admin/semantic-search){target="_blank"} no _Guia do Live Search_.
+* Para implantações que usam o Adobe Commerce Optimizer, consulte [Pesquisa semântica](https://experienceleague.adobe.com/pt-br/docs/commerce/optimizer/setup/semantic-search){target="_blank"} no _Guia do Commerce Optimizer_.

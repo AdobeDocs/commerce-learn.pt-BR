@@ -16,9 +16,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: bd84d6fbf7f409e9e02b6e3a343d9fd7d7b7d101
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '419'
 ht-degree: 0%
 ---
 
@@ -56,4 +56,8 @@ Este vídeo demonstra a integração entre o Adobe Brand Visibility e o Adobe Co
 * Gerar nomes e descrições de produtos centrados no comprador por meio do enriquecimento do catálogo
 * Sincronização do conteúdo do produto enriquecido com o Salesforce Commerce Cloud e visualização da experiência atualizada da loja
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509187?captions=por_br)
+
+## Recursos adicionais
+
+Para saber mais sobre como conectar seu catálogo de comércio ao Adobe Brand Visibility, consulte o [Guia de integração de catálogos de comércio com o Adobe Brand Visibility](https://experienceleague.adobe.com/pt-br/docs/commerce/abv-integration/overview).

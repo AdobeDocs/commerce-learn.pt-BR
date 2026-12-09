@@ -31,9 +31,9 @@ topic_v2:
 subfeature_v2:
   - id: 3c398179-d35a-51ba-b317-6c5b95feef5e
     internal-label: Logs
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '274'
 ht-degree: 0%
 ---
 # Descoberta de produtos Commerce AI
@@ -61,3 +61,6 @@ O **Enriquecimento do catálogo** transforma as especificações e os atributos 
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492327?captions=por_br)
 
+## Recursos adicionais
+
+Para saber mais sobre como melhorar como os agentes de IA acessam, compreendem e combinam produtos à intenção do comprador, consulte o [Guia de Descoberta de Produtos de IA](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/guide-overview).
