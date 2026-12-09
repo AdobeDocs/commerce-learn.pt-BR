@@ -63,4 +63,4 @@ O **Enriquecimento do catálogo** transforma as especificações e os atributos 
 
 ## Recursos adicionais
 
-Para saber mais sobre como melhorar como os agentes de IA acessam, compreendem e combinam produtos à intenção do comprador, consulte o [Guia de Descoberta de Produtos de IA](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview).
+Para saber mais sobre como melhorar como os agentes de IA acessam, compreendem e combinam produtos à intenção do comprador, consulte o [Guia de Descoberta de Produtos de IA](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/guide-overview).
