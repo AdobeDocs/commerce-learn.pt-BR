@@ -59,7 +59,7 @@ O **Enriquecimento do catálogo** transforma as especificações e os atributos 
 * Enriquecimento de catálogo que gera nomes e descrições de produtos otimizados para IA
 * Validação de melhorias usando o AI Content Visibility Checker
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492327?captions=por_br)
 
 ## Recursos adicionais
 

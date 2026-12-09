@@ -56,7 +56,7 @@ Este vídeo demonstra a integração entre o Adobe Brand Visibility e o Adobe Co
 * Gerar nomes e descrições de produtos centrados no comprador por meio do enriquecimento do catálogo
 * Sincronização do conteúdo do produto enriquecido com o Salesforce Commerce Cloud e visualização da experiência atualizada da loja
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509187?captions=por_br)
 
 ## Recursos adicionais
 
