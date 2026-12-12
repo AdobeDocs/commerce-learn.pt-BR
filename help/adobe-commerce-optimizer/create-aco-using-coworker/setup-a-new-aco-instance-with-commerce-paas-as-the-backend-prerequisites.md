@@ -36,7 +36,7 @@ Saiba quais pré-requisitos verificar antes de usar o Adobe CX Enterprise Cowork
 
 Esta sessão verifica apenas os pré-requisitos. A próxima sessão aborda a coleta de detalhes da conexão.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509223)
+>[!VIDEO](https://video.tv.adobe.com/v/3509227?captions=por_br)
 
 ## Vídeos relacionados
 

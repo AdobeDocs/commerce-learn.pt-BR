@@ -50,7 +50,7 @@ Saiba como detectar endereços IP para diferentes ambientes em um projeto da Ado
 
 * Saiba como descobrir o endereço IP de qualquer ambiente na Adobe Commerce Cloud.
 
->[!VIDEO](https://video.tv.adobe.com/v/3457493?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510220?captions=por_br&learn=on)
 
 ## Comando para obter o endereço IP
 
