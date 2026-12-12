@@ -61,7 +61,7 @@ Saiba como usar o Adobe CX Enterprise Coworker para localizar os detalhes de con
 
 Esta sessão reúne somente detalhes da conexão. Mantenha esses valores disponíveis para as tarefas de configuração posteriores na série.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510344)
+>[!VIDEO](https://video.tv.adobe.com/v/3510348?captions=por_br)
 
 ## Vídeos relacionados
 
