@@ -5,11 +5,9 @@ description: descrição do guia
 seo-description: seo-description
 source-git-commit: 505de9cb6be2624984b0d6adf3ec28960d07978c
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '128'
 ht-degree: 0%
-
 ---
-
 
 # Visão geral {#overview}
 
@@ -17,13 +15,13 @@ Uma visão geral de uma a duas frases do produto no qual este guia do usuário s
 
 ## Novidades
 
-* **[Um novo vídeo em destaque (Vídeo)](README.md)**
+* **[Um novo vídeo de recurso (Vídeo)](README.md)**
   <br>
-  *Saiba mais sobre esse novo recurso interessante.*
+  *Saiba mais sobre este novo recurso.*
 
-* **[Um novo vídeo em destaque (Vídeo)](README.md)**
+* **[Um novo vídeo de recurso (Vídeo)](README.md)**
   <br>
-  *Saiba mais sobre esse novo recurso interessante.*
+  *Saiba mais sobre este novo recurso.*
 
 * **[Um novo artigo (Artigo)](README.md)**
   <br>
@@ -39,11 +37,11 @@ Uma visão geral de uma a duas frases do produto no qual este guia do usuário s
     </a>
     <div>
       <a href="#">
-    <strong>Conteúdo de ativação 1</strong>
+    <strong>Conteúdo de habilitação 1</strong>
     </a>
     </div>
     <p>
-    <em>Uma breve descrição do conteúdo de ativação.</em>
+    <em>Uma breve descrição do conteúdo de habilitação.</em>
     <p>
   </td>
    <td>
@@ -52,11 +50,11 @@ Uma visão geral de uma a duas frases do produto no qual este guia do usuário s
     </a>
     <div>
       <a href="#">
-    <strong>Conteúdo de ativação 1</strong>
+    <strong>Conteúdo de habilitação 1</strong>
     </a>
     </div>
     <p>
-    <em>Uma breve descrição do conteúdo de ativação.</em>
+    <em>Uma breve descrição do conteúdo de habilitação.</em>
     <p>
   </td>
   <td>
@@ -65,11 +63,11 @@ Uma visão geral de uma a duas frases do produto no qual este guia do usuário s
     </a>
     <div>
       <a href="#">
-    <strong>Conteúdo de ativação 1</strong>
+    <strong>Conteúdo de habilitação 1</strong>
     </a>
     </div>
     <p>
-    <em>Uma breve descrição do conteúdo de ativação.</em>
+    <em>Uma breve descrição do conteúdo de habilitação.</em>
     <p>
   </td>
 </tr>
