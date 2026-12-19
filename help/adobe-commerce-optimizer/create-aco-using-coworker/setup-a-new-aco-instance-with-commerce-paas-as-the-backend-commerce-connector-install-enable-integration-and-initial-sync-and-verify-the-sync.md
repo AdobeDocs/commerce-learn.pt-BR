@@ -65,4 +65,4 @@ Mantenha as credenciais da API privadas, especialmente o segredo do cliente. Ess
 
 Com o conector instalado e a sincronização do catálogo verificada, volte ao Colaborador para a próxima etapa da implementação.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510539?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510543?captions=por_br&learn=on)
